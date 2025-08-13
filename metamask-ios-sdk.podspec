@@ -17,7 +17,7 @@ The iOS MetaMask SDK enables native iOS apps to interact with the Ethereum block
   s.source_files = 'Sources/metamask-ios-sdk/Classes/**/*'
   s.user_target_xcconfig = { 'EXCLUDED_ARCHS[sdk=iphonesimulator*]' => 'x86_64' }
   s.pod_target_xcconfig = { 'EXCLUDED_ARCHS[sdk=iphonesimulator*]' => 'x86_64' }
-  
+  s.static_framework = true
   s.vendored_frameworks = 'Sources/metamask-ios-sdk/Frameworks/Ecies.xcframework'
   s.dependency 'Starscream', '4.0.6'
   s.dependency 'Socket.IO-Client-Swift', '~> 16.1.0'
